@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movyra</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <div class="logo">
+      <img src="/img/logo.png" alt="Movyra Logo">
+    </div>
+
+    <div class="nav-links">
+
+      <a href="#"><i class="fa-solid fa-house"></i> Início</a>
+      <a href="#"><i class="fa-solid fa-film"></i> Filmes</a>
+      <a href="#"><i class="fa-solid fa-tv"></i> Séries</a>
+
+      <div class="genres-dropdown">
+        <button class="genres-btn">
+          <i class="fa-solid fa-layer-group"></i> Gêneros
+        </button>
+
+        <div class="genres-menu">
+          <a href="#" onclick="fetchByGenre(28)">Ação</a>
+          <a href="#" onclick="fetchByGenre(16)">Animação</a>
+          <a href="#" onclick="fetchByGenre(12)">Aventura</a>
+          <a href="#" onclick="fetchByGenre(35)">Comédia</a>
+          <a href="#" onclick="fetchByGenre(80)">Crime</a>
+          <a href="#" onclick="fetchByGenre(99)">Documentário</a>
+          <a href="#" onclick="fetchByGenre(18)">Drama</a>
+          <a href="#" onclick="fetchByGenre(10751)">Família</a>
+          <a href="#" onclick="fetchByGenre(14)">Fantasia</a>
+          <a href="#" onclick="fetchByGenre(37)">Faroeste</a>
+          <a href="#" onclick="fetchByGenre(878)">Ficção Científica</a>
+          <a href="#" onclick="fetchByGenre(10752)">Guerra</a>
+          <a href="#" onclick="fetchByGenre(36)">História</a>
+          <a href="#" onclick="fetchByGenre(9648)">Mistério</a>
+          <a href="#" onclick="fetchByGenre(10749)">Romance</a>
+          <a href="#" onclick="fetchByGenre(27)">Terror</a>
+          <a href="#" onclick="fetchByGenre(53)">Thriller</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" placeholder="Pesquisar filmes...">
+    </div>
+
+    <div class="menu-toggle">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main>
+    <div id="movies"></div>
+  </main>
+
+  <button id="backToTop">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
