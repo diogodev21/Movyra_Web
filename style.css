@@ -1,0 +1,365 @@
+/*================== RESET DO SITE ====================*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #0f0f0f;
+  color: white;
+}
+
+/*================== BARRA DE NAVEGACAO ====================*/
+
+.BarraDeNavegacao {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  background-color: #141414;
+  border-bottom: 2px solid #ffd000;
+}
+
+/*================== lOGO DO SITE ====================*/
+
+.LogoDoSite {
+  display: flex;
+  align-items: center;
+  height: 140%;
+  transition: 0.3s ease;
+  overflow: visible;
+}
+
+.LogoDoSite img {
+  height: 130%;
+  max-height: none;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(255, 208, 0, 0.35));
+}
+
+.LogoDoSite img:hover {
+  transform: scale(1.05);
+}
+
+/*================== NAVEGACAO DO CABECALHO ====================*/
+
+.LinksDeNavegacao {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.LinksDeNavegacao a {
+  color: white;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: clamp(13px, 1.2vw, 16px);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 0;
+  transition: 0.3s;
+}
+
+.LinksDeNavegacao a i {
+  font-size: 14px;
+  color: #ffd000;
+}
+
+.LinksDeNavegacao a:hover {
+  color: #ffd000;
+}
+
+.LinksDeNavegacao a:hover i {
+  transform: scale(1.2);
+  transition: 0.3s;
+}
+
+/* SEARCH */
+
+.BarraDePesquisa {
+  display: flex;
+  align-items: center;
+  background-color: #1c1c1c;
+  padding: 8px 15px;
+  border-radius: 30px;
+  transition: 0.3s;
+  border: 1px solid transparent;
+}
+
+.BarraDePesquisa i {
+  color: #ffd000;
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.BarraDePesquisa input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 14px;
+  width: clamp(120px, 12vw, 180px);
+}
+
+.BarraDePesquisa:focus-within {
+  border: 1px solid #ffd000;
+  box-shadow: 0 0 8px rgba(255, 208, 0, 0.4);
+}
+
+/*================== OPCOES DO GENEROS ====================*/
+
+.Generos-Dropdown {
+  position: relative;
+}
+
+.Generos-Bottao {
+  background: none;
+  border: none;
+  color: white;
+  font-size: clamp(13px, 1.2vw, 16px);
+  font-family: "Poppins", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 0;
+  transition: 0.3s;
+}
+
+.Generos-Bottao i {
+  color: #ffd000;
+  font-size: 14px;
+}
+
+.Generos-Bottao:hover {
+  color: #ffd000;
+}
+
+.Generos-Menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #141414;
+  padding: 15px;
+  border-radius: 12px;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 220px;
+  z-index: 1000;
+  border: 1px solid #333;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.25s ease;
+}
+
+.Generos-Menu a {
+  text-decoration: none;
+  color: #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.Generos-Menu a:hover {
+  color: #ffd000;
+  transform: translateX(5px);
+}
+
+.Generos-Dropdown:hover .Generos-Menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* MAIN */
+
+main {
+  padding: 40px 5%;
+}
+
+/* GRID FILMES */
+
+#movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 25px;
+}
+
+/* CARD FILME */
+
+.movie-card {
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 12px;
+}
+
+.movie-info h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.movie-info span {
+  font-size: 12px;
+  color: #ffd000;
+}
+
+/* FILTROS (se usar futuramente) */
+
+.movie-filters {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.movie-filters button {
+  background-color: #1c1c1c;
+  border: 1px solid #ffd000;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movie-filters button:hover {
+  background-color: #ffd000;
+  color: black;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffd000;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffea4d;
+}
+
+/* Firefox */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #ffd000 #0f0f0f;
+}
+
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background: #ffd000;
+  color: black;
+  font-size: 18px;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px rgba(255, 208, 0, 0.6);
+  transition: 0.3s;
+  z-index: 999;
+}
+
+#backToTop:hover {
+  transform: scale(1.15);
+  background: #ffea4d;
+}
+
+/* BOTÃO HAMBURGUER */
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  color: #ffd000;
+  cursor: pointer;
+}
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+  .LinksDeNavegacao {
+    position: fixed;
+    top: 80px;
+    right: -100%;
+    width: 250px;
+    height: calc(100vh - 80px);
+    background: #141414;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    gap: 25px;
+    transition: 0.4s ease;
+    border-left: 2px solid #ffd000;
+    z-index: 9999;
+  }
+
+  .BarraDePesquisa {
+    padding: 6px 10px;
+  }
+
+  .BarraDePesquisa input {
+    width: 100px;
+    font-size: 12px;
+  }
+
+  .LinksDeNavegacao.active {
+    right: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .LinksDeNavegacao.active {
+    right: 0;
+  }
+
+  .BarraDePesquisa {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
